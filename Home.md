@@ -1,27 +1,30 @@
 # About the PHP Version of Pattern Lab
 
-The PHP version of Pattern Lab is, at its core, a static site generator. It combines platform-agnostic assets, like the Mustache-based patterns and the JavaScript-based viewer, with a PHP-based "builder" that transforms and dynamically builds the Pattern Lab site. By making it a static site generator, the PHP version of Pattern Lab strongly separates views and data from build logic from presentation. The PHP version should be seen as a reference for other developers as they build their own Pattern Lab Builders in their language of choice.
+The PHP version of Pattern Lab is, at its core, a static site generator. It combines platform-agnostic assets, like the [Mustache](http://mustache.github.io/)-based patterns and the JavaScript-based viewer, with a PHP-based "builder" that transforms and dynamically builds the Pattern Lab site. By making it a static site generator, the PHP version of Pattern Lab strongly separates patterns, data, and presentation from build logic. The PHP version should be seen as a reference for other developers to improve upon as they build their own Pattern Lab Builders in their language of choice.
 
 ## Getting Started
 
-Pattern Lab should be relatively easy for anyone to get up and running. 
+The PHP version of Pattern Lab should be relatively easy for anyone to get up and running. 
 
 * Requirements
-* Installing the PHP version of Pattern Lab
-* Setting Up Apache
+* Installing the PHP Version of Pattern Lab
 * Generating the Pattern Lab Website for the First Time
+* Setting Up Apache to use the Advanced Features
+* Using the Command-line Options
 
 ## Working with Patterns
 
-Patterns are the core element of Pattern Lab. Understanding how they work is the key to getting the most out of the system.
+Patterns are the core element of Pattern Lab. Understanding how they work is the key to getting the most out of the system. Patterns use [Mustache](http://mustache.github.io/) so please read [Mustache's docs](http://mustache.github.io/mustache.5.html) as well.
 
 * How Patterns Are Organized
-* Including One Pattern Within Another
-* Managing Static Assets for a Pattern
-* Modifying the Standard Header & Footer for Patterns
-* "Commenting Out" Patterns
 * Adding New Patterns
+* Reorganizing Patterns
+* "Hiding" Patterns in the Navigation
+* Including One Pattern Within Another
+* Managing the Images and JavaScript for a Pattern
+* Modifying the Styles for a Pattern
 * Creating & Working With Dynamic Data for a Pattern
+* Modifying the Standard Header & Footer for Patterns
 
 ## Using the Advanced Features
 
