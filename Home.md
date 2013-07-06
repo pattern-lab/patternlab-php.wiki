@@ -19,6 +19,7 @@ Patterns are the core element of Pattern Lab. Understanding how they work is the
 * Including One Pattern Within Another
 * Managing Static Assets for a Pattern
 * Modifying the Standard Header & Footer for Patterns
+* "Commenting Out" Patterns
 * Adding New Patterns
 * Creating & Working With Dynamic Data for a Pattern
 
