@@ -20,7 +20,7 @@ Patterns are the core element of Pattern Lab. Understanding how they work is the
 * Adding New Patterns
 * Reorganizing Patterns
 * "Hiding" Patterns in the Navigation
-* Including One Pattern Within Another
+* [Including One Pattern Within Another](https://github.com/pattern-lab/patternlab-php/wiki/Including-One-Pattern-Within-Another)
 * Managing the Images and JavaScript for a Pattern
 * Modifying the Styles for a Pattern
 * Creating & Working With Dynamic Data for a Pattern
