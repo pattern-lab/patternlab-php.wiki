@@ -21,10 +21,10 @@ Patterns are the core element of Pattern Lab. Understanding how they work is the
 * [Reorganizing Patterns](https://github.com/pattern-lab/patternlab-php/wiki/Reorganizing-Patterns)
 * ["Hiding" Patterns in the Navigation](https://github.com/pattern-lab/patternlab-php/wiki/Hiding-Patterns-in-the-Navigation)
 * [Including One Pattern Within Another](https://github.com/pattern-lab/patternlab-php/wiki/Including-One-Pattern-Within-Another)
-* Managing the Images and JavaScript for a Pattern
-* Modifying the Styles for a Pattern
-* Creating & Working With Dynamic Data for a Pattern
-* Modifying the Standard Header & Footer for Patterns
+* [Managing the Images and JavaScript for a Pattern](https://github.com/pattern-lab/patternlab-php/wiki/Managing-the-Images-and-JavaScript-for-a-Pattern)
+* [Modifying the Styles for a Pattern](https://github.com/pattern-lab/patternlab-php/wiki/Modifying-the-Styles-for-a-Pattern)
+* [Creating & Working With Dynamic Data for a Pattern](https://github.com/pattern-lab/patternlab-php/wiki/Creating-&-Working-With-Dynamic-Data-for-a-Pattern)
+* [Modifying the Standard Header & Footer for Patterns](https://github.com/pattern-lab/patternlab-php/wiki/Modifying-the-Standard-Header-&-Footer-for-Patterns)
 
 ## Using the Advanced Features
 
