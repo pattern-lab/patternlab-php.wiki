@@ -7,7 +7,7 @@ The PHP version of Pattern Lab is, at its core, a static site generator. It comb
 The PHP version of Pattern Lab should be relatively easy for anyone to get up and running. 
 
 * [Requirements](https://github.com/pattern-lab/patternlab-php/wiki/Requirements)
-* Installing the PHP Version of Pattern Lab
+* [Installing the PHP Version of Pattern Lab](https://github.com/pattern-lab/patternlab-php/wiki/Installing-the-PHP-Version-of-Pattern-Lab)
 * [Generating the Pattern Lab Website for the First Time](https://github.com/pattern-lab/patternlab-php/wiki/Generating-the-Pattern-Lab-Website-for-the-First-Time)
 * Setting Up Apache to use the Advanced Features
 * Using the Command-line Options
