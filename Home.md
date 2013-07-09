@@ -8,7 +8,7 @@ The PHP version of Pattern Lab should be relatively easy for anyone to get up an
 
 * [Requirements](https://github.com/pattern-lab/patternlab-php/wiki/Requirements)
 * Installing the PHP Version of Pattern Lab
-* Generating the Pattern Lab Website for the First Time
+* [Generating the Pattern Lab Website for the First Time](https://github.com/pattern-lab/patternlab-php/wiki/Generating-the-Pattern-Lab-Website-for-the-First-Time)
 * Setting Up Apache to use the Advanced Features
 * Using the Command-line Options
 
