@@ -18,4 +18,4 @@ Your browser should now be listening for auto-reload events and the Pattern Lab 
 
 ## How to Stop the Service
 
-To stop watching files on Mac OS X you can press `CTRL+C` in the Terminal window where the process is running.
+To stop the service on Mac OS X you can press `CTRL+C` in the Terminal window where the process is running.
