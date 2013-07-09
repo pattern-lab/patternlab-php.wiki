@@ -1,0 +1,1 @@
+Installing the PHP version of Pattern Lab should be as simple as visiting the [project repository on GitHub](https://github.com/pattern-lab/patternlab-php/) and either cloning the project or downloading a ZIP file of the project. All code and required libraries are distributed with the project.
