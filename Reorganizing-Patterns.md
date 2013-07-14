@@ -17,3 +17,7 @@ You may want to put some space between the numbers just in case you want to furt
     10-definition.mustache
 
 The numbers will not show up when Pattern Lab displays the name of the pattern in the drop-down navigation. They're simply a re-ordering mechanism.
+
+## Can Pattern Types & Pattern Sub-Types Be Reorganized in the Same Way?
+
+Yes.
