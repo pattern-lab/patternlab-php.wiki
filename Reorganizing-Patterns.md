@@ -21,3 +21,9 @@ The numbers will not show up when Pattern Lab displays the name of the pattern i
 ### Can Pattern Types & Pattern Sub-Types Be Reorganized in the Same Way?
 
 Yes.
+
+### Do Pattern Partials Need to be Updated to Reflect the Numbering?
+
+Assuming you use the partials shorthand then, no, you don't have to worry about including the numbering in the pattern partial. The PHP version  of Pattern Lab will find the pattern regardless of its numbering. For example, the partial call would look like this for `definition.mustache`, `03-definition.mustache` or `10-definition.mustache`:
+
+    {{> atoms-definition }} 
