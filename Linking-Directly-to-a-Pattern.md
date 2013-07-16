@@ -1,4 +1,4 @@
-The Pattern Lab website allows you to send a direct link to a particular pattern to a client or another developer. 
+You can link directly to any pattern listed on the Pattern Lab website. This might be useful when asking clients for feedback on a particular template or page pattern.
 
 ## Creating a Link from the Pattern View
 
