@@ -6,8 +6,8 @@ _Brad has to add this feature to the Pattern Lab website._
 
 ## Manually Creating the Link
 
-It's also very easy to manually create a link. Simply append `?p=pattern-name` to the end of the address for your Pattern Lab website. For example, if we wanted to link to the `templates-article` pattern we'd add the following to the address for our Pattern Lab website:
+It's also very easy to create a link manually. Simply append `?p=pattern-name` to the end of the address for your Pattern Lab website. For example, if we wanted to link to the `templates-article` pattern we'd add the following to the address for our Pattern Lab website:
 
     ?p=templates-article
 
-Direct links support the [shorthand partials syntax](https://github.com/pattern-lab/patternlab-php/wiki/Including-One-Pattern-Within-Another) found in the PHP version of Pattern Lab. Just provide part of a pattern name and Pattern Lab will attempt to resolve it. 
+The direct link feature supports the [shorthand partials syntax](https://github.com/pattern-lab/patternlab-php/wiki/Including-One-Pattern-Within-Another) found in the PHP version of Pattern Lab. Just provide part of a pattern name and Pattern Lab will attempt to resolve it. 
