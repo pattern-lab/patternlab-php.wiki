@@ -1,4 +1,4 @@
-When setting up atoms, molecules, and organisms using the central `data.json` file for your data variables and values may work just fine. When fleshing out templates & pages, where data may need to be unique to each page but still use the same partials, the central `data.json` file can become very cumbersome. In order to work around this the PHP version of Pattern Lab allows you to define pattern-specific JSON files that allow you to override the default values.
+Setting up data variables and values for your atoms, molecules, and organisms using the central `data.json` may work just fine. When fleshing out templates & pages, where data may need to be unique to each page but each will still use the same molecules and organisms, the central `data.json` file can become cumbersome. In order to work around this the PHP version of Pattern Lab allows you to define pattern-specific JSON files that allow you to override the default values found in `source/_data/data.json` or `source/_data/listitems.json`.
 
 ## Setting Up Pattern-specific Data
 
