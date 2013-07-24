@@ -6,11 +6,11 @@ The first thing we'll want to do is set-up the pattern that we're going to loop 
 
     <div class="comment-container">
         <div class="comment-meta">
-            <img src="{{ avatar.src }}" alt="{{ avatar.alt }}" />
+            <img src="{{ avatar }}" alt="{{ name.first }}'s Avatar" />
             <h4 class="comment-name"><a href="#">{{ name.first }} {{ name.last }}</a></h4>
         </div>
         <div class="comment-text">
-            <p>{{ comment }} </p>
+            <p>{{ comment-text }}</p>
         </div>
     </div>
 
@@ -26,27 +26,29 @@ The [Introduction to JSON & Mustache](https://github.com/pattern-lab/patternlab-
 
 Since we want to have unique comments we need to add them all to a single container. In our `data.json` file we'd add the following:
 
-    "comments": []
+    "comments": [ ]
 
-The brackets, `[]`, denote that we're going to have a list of items that can be looped over. Let's add the three comments that we'd like to see in our example:
+The brackets, `[ ]`, denote that we're going to have a list of items that can be looped over. Let's add the three comments that we'd like to see in our example:
 
     "comments": [
         {
-            "avatar": { "src": "../../images/fpo_avatar.png", "alt": "Avatar" },
-            "name":   { "first": "Dave", "last": "Olsen" },
-            "comment": "Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts."
+            "avatar":  "../../images/fpo_avatar.png" ,
+            "name":    { "first": "Dave", "last": "Olsen" },
+            "comment-text": "Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts."
         },
         {
-            "avatar": { "src": "../../images/fpo_avatar.png", "alt": "Avatar" },
-            "name":   { "first": "Brad", "last": "Frost" },
-            "comment": "Separated they live in Bookmarksgrove right at the coast of the Semantics, a large language ocean."
+            "avatar":  "../../images/fpo_avatar.png",
+            "name":    { "first": "Brad", "last": "Frost" },
+            "comment-text": "Separated they live in Bookmarksgrove right at the coast of the Semantics, a large language ocean."
         },
         {
-            "avatar": { "src": "../../images/fpo_avatar.png", "alt": "Avatar" },
-            "name":   { "first": "Han", "last": "Solo" },
-            "comment": "A small river named Duden flows by their place and supplies it with the necessary regelialia."
+            "avatar":  "../../images/fpo_avatar.png",
+            "name":    { "first": "Han", "last": "Solo" },
+            "comment-text": "A small river named Duden flows by their place and supplies it with the necessary regelialia."
         }
     ]
+
+Each comment is separated from one another by curly braces `{ }`. Within each comment are the keys, for example `avatar`, that match the Mustache variable names in our `single-comment-data` pattern. The values given to these keys, for example `../../images/fpo_avatar.png`, are what will appear when our Mustache partial is rendered.
 
 ## Setting Up the Multiple Comment Partial
 
@@ -74,3 +76,38 @@ Because we're referencing a partial, `{{> molecules-single-comment-data }}`, wit
 ## The Output
 
 Combining the `comment-thread-data` organism, the `single-comment-data` partial, and the data from `data.json` would result in the following unique output giving us a better representation of what a comment thread on our website might look like:
+
+    <section class="comments section">
+        <div class="comments-container" id="comments-container">
+            <h2 class="section-title">Comment List</h2>
+            <div class="comment-list">
+                <div class="comment-container">
+                    <div class="comment-meta">
+                        <img src="../../images/fpo_avatar.png" alt="Dave's Avatar" />
+                        <h4 class="comment-name"><a href="#">Dave Olsen</a></h4>
+                    </div>
+                    <div class="comment-text">
+                        <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.</p>
+                    </div>
+                </div>
+                <div class="comment-container">
+                    <div class="comment-meta">
+                        <img src="../../images/fpo_avatar.png" alt="Brad's Avatar" />
+                        <h4 class="comment-name"><a href="#">Brad Frost</a></h4>
+                    </div>
+                    <div class="comment-text">
+                        <p>Separated they live in Bookmarksgrove right at the coast of the Semantics, a large language ocean.</p>
+                    </div>
+                </div>
+                <div class="comment-container">
+                    <div class="comment-meta">
+                        <img src="../../images/fpo_avatar.png" alt="Han's Avatar" />
+                        <h4 class="comment-name"><a href="#">Han Solo</a></h4>
+                    </div>
+                    <div class="comment-text">
+                        <p>A small river named Duden flows by their place and supplies it with the necessary regelialia.</p>
+                    </div>
+                </div>
+            </div>
+        </div> 
+    </section>
