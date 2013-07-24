@@ -10,7 +10,7 @@ The first thing we'll want to do is set-up the pattern that we're going to loop 
             <h4 class="comment-name"><a href="#">{{ name.first }} {{ name.last }}</a></h4>
         </div>
         <div class="comment-text">
-            <p>{{ description }} </p>
+            <p>{{ comment }} </p>
         </div>
     </div>
 
@@ -22,6 +22,31 @@ This pattern should be saved as `molecules/components/single-comment-data.mustac
 
 ## Setting Up Our Comments
 
+The [Introduction to JSON & Mustache](https://github.com/pattern-lab/patternlab-php/wiki/Introduction-to-JSON-&-Mustache-Variables) tutorial should provide a good reference for understanding how we're going to use the data. We're going to be expanding upon the "Nested Variables" example. 
+
+Since we want to have unique comments we need to add them all to a single container. In our `data.json` file we'd add the following:
+
+    "comments": []
+
+The brackets, `[]`, denote that we're going to have a list of items that can be looped over. Let's add the three comments that we'd like to see in our example:
+
+    "comments": [
+        {
+            "avatar": { "src": "../../images/fpo_avatar.png", "alt": "Avatar" },
+            "name":   { "first": "Dave", "last": "Olsen" },
+            "comment": "Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts."
+        },
+        {
+            "avatar": { "src": "../../images/fpo_avatar.png", "alt": "Avatar" },
+            "name":   { "first": "Brad", "last": "Frost" },
+            "comment": "Separated they live in Bookmarksgrove right at the coast of the Semantics, a large language ocean."
+        },
+        {
+            "avatar": { "src": "../../images/fpo_avatar.png", "alt": "Avatar" },
+            "name":   { "first": "Han", "last": "Solo" },
+            "comment": "A small river named Duden flows by their place and supplies it with the necessary regelialia."
+        }
+    ]
 
 ## Setting Up the Multiple Comment Partial
 
@@ -49,4 +74,3 @@ Because we're referencing a partial, `{{> molecules-single-comment-data }}`, wit
 ## The Output
 
 Combining the `comment-thread-data` organism, the `single-comment-data` partial, and the data from `data.json` would result in the following unique output giving us a better representation of what a comment thread on our website might look like:
-
