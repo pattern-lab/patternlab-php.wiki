@@ -1,4 +1,4 @@
-There may be times when you want to use one pattern to represent repeatable content, like comments, but you don't want to have the same content show up multiple times. Rather than create different patterns with different examples of content to mimic "a reall comments section" you can, instead, combine partials with comment examples that you can store in `source/_data/data.json`.
+There may be times when you want to use one pattern to represent repeatable content, like comments, but you don't want to have the same content show up multiple times. Rather than create different patterns with different examples of content to mimic "a real comments section" you can, instead, combine partials with comment examples that you can store in `source/_data/data.json`.
 
 ## Setting Up the Single Comment Pattern
 
