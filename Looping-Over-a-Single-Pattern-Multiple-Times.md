@@ -67,7 +67,7 @@ Now we have to set-up the pattern that will combine our `single-comment-data` pa
 
 This pattern should be saved as `organisms/comments/comment-thread-data.mustache`.
 
-Again, the HTML mark-up should be self-explanatory. What's important to note is how we reference the Mustache variable from `data.json` that we know has the unique content for each item. Rather than just using `{{ comments }}` we instead treat it sort of like an HTML tag. It has an open tag, `{{# comments }}`, and a closing tag, `{{/ comments }}. Anything within those tags will be looped over the same number of times as the number of elements in our `comments` variable from `data.json`. In our example we set-up three comments so the loop would run three times. 
+Again, the HTML mark-up should be self-explanatory. What's important to note is how we reference the Mustache variable from `data.json` that we know has the unique content for each item. Rather than just using `{{ comments }}` we instead treat it sort of like an HTML tag. It has an open tag, `{{# comments }}`, and a closing tag, `{{/ comments }}`. Anything within those tags will be looped over the same number of times as the number of elements in our `comments` variable from `data.json`. In our example we set-up three comments so the loop would run three times. 
 
 Because we're referencing a partial, `{{> molecules-single-comment-data }}`, within our loop it gets rendered three times with the Mustache variables being replaced by the data found in the `comments` array in `data.json`.
 
