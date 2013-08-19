@@ -5,7 +5,7 @@ The PHP version of Pattern Lab has the ability to watch for changes to patterns 
 To set-up the watch on Mac OS X you can do the following:
 
 1. Open `scripts/`
-2. Double-click `startAutoRegenerate.command`
+2. Double-click `startWatcher.command`
 
 You can also start the watch from the command line. To do so open Terminal and navigate to the root of the `patternlab-php` directory. Type:
 
