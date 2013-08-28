@@ -1,8 +1,8 @@
 You can link directly to any pattern listed on the Pattern Lab website. This might be useful when asking clients for feedback on a particular template or page pattern.
 
-## Creating a Link from the Pattern View
+## Copy & Paste
 
-_Brad has to add this feature to the Pattern Lab website._
+The simplest method is to copy the address found in the address bar.
 
 ## Manually Creating the Link
 
