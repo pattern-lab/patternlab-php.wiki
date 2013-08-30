@@ -67,11 +67,16 @@ The list text attributes were built using several lorem ipsum generators. The im
     title
     description
     url
+    headline.short      (~37 characters long)
+    headline.long       (~72 characters long)
+    excerpt.short       (~150 characters long)
+    excerpt.medium      (~233 characters long)
+    excerpt.long        (~450 characters long)
     img.avatar.src
     img.avatar.alt
     img.square.src
     img.square.alt
-    img.rectangle.src
+    img.rectangle.src   (4x3 aspect ratio)
     img.rectangle.alt
     name.first          (e.g. Junius)
     name.firsti         (e.g. J)
