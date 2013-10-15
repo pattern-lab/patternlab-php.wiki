@@ -11,6 +11,7 @@ The PHP version of Pattern Lab should be relatively easy for anyone to get up an
 * [Generating the Pattern Lab Website for the First Time](https://github.com/pattern-lab/patternlab-php/wiki/Generating-the-Pattern-Lab-Website-for-the-First-Time)
 * [Editing the Pattern Lab Website Source Files](https://github.com/pattern-lab/patternlab-php/wiki/Editing-the-Pattern-Lab-Website-Source-Files)
 * [Using the Command-line Options](https://github.com/pattern-lab/patternlab-php/wiki/Using-the-Command-line-Options)
+* [Accessing the Command Prompt on Windows](https://github.com/pattern-lab/patternlab-php/wiki/Accessing-the-Command-Prompt-on-Windows)
 
 ## Working with Patterns
 
