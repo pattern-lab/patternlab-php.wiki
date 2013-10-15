@@ -11,4 +11,4 @@ You can also generate the Pattern Lab website from the command line. To do so op
 
     php builder/builder.php -g
 
-The site should now be generated and available for browsing.
+The site should now be generated and available for browsing. You can use the same command [via the Command Prompt on Windows](https://github.com/pattern-lab/patternlab-php/wiki/Accessing-the-Command-Prompt-on-Windows).
