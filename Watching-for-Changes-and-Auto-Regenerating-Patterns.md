@@ -7,7 +7,7 @@ To set-up the watch on Mac OS X you can do the following:
 1. Open `scripts/`
 2. Double-click `startWatcher.command`
 
-You can also start the watch from the command line. To do so open Terminal and navigate to the root of the `patternlab-php` directory. Type:
+You can also start the watch from the command line. To do so open Terminal and navigate to the root of the `patternlab-php` directory. You can use the same command [via the Command Prompt on Windows](https://github.com/pattern-lab/patternlab-php/wiki/Accessing-the-Command-Prompt-on-Windows). Type:
 
     php builder/builder.php -w
 
