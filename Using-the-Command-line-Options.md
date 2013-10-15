@@ -1,4 +1,4 @@
-If you're using Mac OS X all of the options for using the PHP version of Pattern Lab are available under the `scripts/` directory. Simply double-click on the appropriate `.command` file and the service should run. If you'd rather use the command line or aren't using Mac OS X here are the available options.
+If you're using Mac OS X all of the options for using the PHP version of Pattern Lab are available under the `scripts/` directory. Simply double-click on the appropriate `.command` file and the service should run. If you'd rather use the command line, [are using Windows](https://github.com/pattern-lab/patternlab-php/wiki/Accessing-the-Command-Prompt-on-Windows), or are some other OS other than Mac OS X here are the available options. 
 
     php builder/builder.php -g
       Iterates over the 'source' directories & files and generates the entire site a single time.
