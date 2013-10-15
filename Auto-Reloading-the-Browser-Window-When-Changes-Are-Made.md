@@ -8,7 +8,7 @@ To start the service on Mac OS X you can do the following:
 2. Double-click `startAutoReloadServer.command`
 3. Refresh the Pattern Lab site
 
-You can also start the service from the command line. To do so open Terminal and navigate to the root of the patternlab-php directory. Type:
+You can also start the service from the command line. To do so open Terminal and navigate to the root of the patternlab-php directory. You can use the same command [via the Command Prompt on Windows](https://github.com/pattern-lab/patternlab-php/wiki/Accessing-the-Command-Prompt-on-Windows). Type:
 
     php listeners/contentSyncBroadcasterServer.php
 
