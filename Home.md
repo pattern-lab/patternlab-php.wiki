@@ -46,3 +46,9 @@ By default, the Pattern Lab assets can be manually generated and the Pattern Lab
 * [Watching for Changes and Auto-Regenerating Patterns](https://github.com/pattern-lab/patternlab-php/wiki/Watching-for-Changes-and-Auto-Regenerating-Patterns)
 * [Auto-Reloading the Browser Window When Changes Are Made](https://github.com/pattern-lab/patternlab-php/wiki/Auto-Reloading-the-Browser-Window-When-Changes-Are-Made)
 * [Multi-browser & Multi-device Testing with Page Follow](https://github.com/pattern-lab/patternlab-php/wiki/Multi-browser-&-Multi-device-Testing-with-Page-Follow)
+
+## Working With Third-Party Tools
+
+The PHP version of Pattern Lab doesn't support third-party tools like Sass on purpose. It attempts to be as tool agnostic as possible. Developers may choose to use Sass though and we're trying to collect directions on how to best combine the tools:
+
+* [Integration with Compass](https://github.com/pattern-lab/patternlab-php/wiki/Integration-with-Compass)
