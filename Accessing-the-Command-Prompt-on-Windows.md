@@ -1,1 +1,1 @@
-If you're on Windows you'll need to use the command line options when using the PHP version of Pattern Lab. To access the command prompt you can follow the [directions from Microsoft](http://windows.microsoft.com/en-us/windows-vista/open-a-command-prompt-window).
+The [official documentation](http://pattern-lab.info/docs/index.html) for the PHP version of Pattern Lab [has moved](http://pattern-lab.info/docs/index.html).
