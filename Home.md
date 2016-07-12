@@ -1,1 +1,1 @@
-The [official documentation](http://pattern-lab.info/docs/index.html) for the PHP version of Pattern Lab [has moved](http://pattern-lab.info/docs/index.html).
+The [official documentation](http://pattern-lab.info/docs/index.html) for the PHP version of Pattern Lab [has moved](http://patternlab.io/docs).
